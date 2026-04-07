@@ -1,0 +1,18 @@
+# Arquivos temporários
+*.tmp
+*.temp
+temp.html
+
+# Logs
+*.log
+
+# Diretórios de sistema
+.DS_Store
+Thumbs.db
+
+# Node modules (se usar no futuro)
+node_modules/
+
+# Arquivos de IDE
+.vscode/
+.idea/

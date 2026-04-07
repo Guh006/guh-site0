@@ -1,0 +1,14 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "canAccessMenu": true,
+    "manageUsers": true
+  },
+  {
+    "username": "guh",
+    "password": "1234",
+    "canAccessMenu": true,
+    "manageUsers": false
+  }
+]
